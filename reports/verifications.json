@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-10-31",
+  "updated_at": "2026-12-11",
   "records": [
     {
       "id": "verify-20260606-initial",
@@ -1057,6 +1057,98 @@
       },
       "result": "pending_review",
       "notes": "按维护者要求收录修狗TV。已查阅 GitHub README、GPL-3.0 许可与 API 元数据，确认 Windows 平台、TVBox 配置与 spider 插件兼容说明。Star 数为收录时快照，未安装测试播放功能。"
+    },
+    {
+      "id": "verify-20261211-meow-description",
+      "resource_ids": [
+        "github-com-72"
+      ],
+      "checked_at": "2026-12-11",
+      "checked_by": "maintainer",
+      "method": "manual",
+      "environment": {
+        "region": "unspecified",
+        "network": "metadata update"
+      },
+      "result": "pending_review",
+      "notes": "按维护者要求将猫窝 Meow 简介与短简介修改为“GPL3.0 开源跨端影视客户端宿主”，并同步添加至 zhuiju.me 开源项目；仅修改文案，未重新验证软件功能。"
+    },
+    {
+      "id": "verify-20261211-uu-description-platform-order",
+      "resource_ids": [
+        "uulook-top-70"
+      ],
+      "checked_at": "2026-12-11",
+      "checked_by": "maintainer",
+      "method": "manual",
+      "environment": {
+        "region": "unspecified",
+        "network": "metadata update"
+      },
+      "result": "pending_review",
+      "notes": "按维护者要求，UU影视简介改为“精选高清影视资源”，支持平台 Android，排序位于 Animeko 下方。同步后台影视APP分类，补齐 SeleneTV、Kazumi、Animeko 和 UU影视，刷新核验顺序。未重新验证应用功能。"
+    },
+    {
+      "id": "verify-20261211-juchang-yxxq",
+      "resource_ids": [
+        "juchangtv-cc-76",
+        "yxxq25-cc-74"
+      ],
+      "checked_at": "2026-12-11",
+      "checked_by": "maintainer",
+      "method": "manual",
+      "environment": {
+        "region": "unspecified",
+        "network": "metadata update"
+      },
+      "result": "pending_review",
+      "notes": "维护者明确剧场tv五星、简介“热门短剧与连载剧集”并加实际提交者 @zuixindizhi001 贡献链接；README置顶，后台排序-2（原第一条多多影视为-1），刷新确认首位。映像星球补录为四星、简介加同一贡献者链接；按五星筛选规则仅收录README。未重新测试播放。"
+    },
+    {
+      "id": "verify-20261211-juchang-101movies-summary",
+      "resource_ids": [
+        "juchangtv-cc-76",
+        "101movies-pages-dev-62"
+      ],
+      "checked_at": "2026-12-11",
+      "checked_by": "maintainer",
+      "method": "manual",
+      "environment": {
+        "region": "unspecified",
+        "network": "metadata update"
+      },
+      "result": "pending_review",
+      "notes": "维护者要求剧场tv简介缩短为“热门短剧与剧集（@zuixindizhi001贡献）”；101Movies改为“开源免登录影视站（@dexterchock贡献）”，贡献者依据资源原始提交记录。同步README与后台；未重测播放。"
+    },
+    {
+      "id": "verify-20261211-zhuiying-description",
+      "resource_ids": [
+        "zhuiying"
+      ],
+      "checked_at": "2026-12-11",
+      "checked_by": "maintainer",
+      "method": "manual",
+      "environment": {
+        "region": "unspecified",
+        "network": "metadata update"
+      },
+      "result": "pending_review",
+      "notes": "维护者要求将追影简介与短简介修改为“蓝光高清/无广告免费（需梯子）”，同步README与后台；未重新测试播放。"
+    },
+    {
+      "id": "verify-20261211-yxxq-summary-shortening",
+      "resource_ids": [
+        "yxxq25-cc-74"
+      ],
+      "checked_at": "2026-12-11",
+      "checked_by": "maintainer",
+      "method": "manual",
+      "environment": {
+        "region": "unspecified",
+        "network": "metadata update"
+      },
+      "result": "pending_review",
+      "notes": "按维护者要求，映像星球简介与短简介改为“蓝光高分电影剧集（@zuixindizhi001贡献）”，保留贡献者链接及四星评分。"
     }
   ]
 }
